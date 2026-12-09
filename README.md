@@ -13,6 +13,17 @@ A desktop-based Personal Expense Tracker developed using Python. It helps users 
 - Category-wise expense analysis
 - Pie chart and bar chart visualization
 
+
+Screenshot 2026-12-09 102043.png
+![Personal Expense Tracker Dashboard](Screenshot 2026-12-09 102043.png)
+
+
+
+
+
+
+
+
 ## Technologies Used
 - Python
 - Tkinter
